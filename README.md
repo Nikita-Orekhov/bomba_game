@@ -24,3 +24,5 @@ HTML, CSS, JavaScript (без фреймворков), Web Audio API, Vibration 
 
 ## Автор
 Космынин Арсений Станиславович, группа 251-331
+
+Альтернативные правила — в файле alternative_rules.md.
